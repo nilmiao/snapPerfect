@@ -1,3 +1,6 @@
 build/
 .build/
 .swiftpm/
+
+# 本地接力笔记，不入库
+HANDOFF.md
