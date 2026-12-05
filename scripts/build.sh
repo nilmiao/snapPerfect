@@ -66,5 +66,6 @@ if [[ "${1:-}" == "--install" ]]; then
         rm -rf "$DEST"
     fi
     ditto "$APP" "$DEST"
+    xattr -dr com.apple.quarantine "$DEST" 2>/dev/null || true
     echo "==> 已安装到 $DEST"
 fi
